@@ -75,14 +75,19 @@
 
 9.File viweing  Commands : 
 
-	head file.txt - Display first 10 lines .
+	head file.txt	 - Display first 10 lines .
 
-	tail file.txt - Display last 10 lines. 
+	tail file.txt	 - Display last 10 lines.
 
-	less file.txt - Viwe file page by page. 
+	tail -f file.txt - Monitor new line in a file. 
 
-	wc file.txt   - Count lines , words and charaters.
+	less file.txt 	- Viwe file page by page. 
 
+	wc file.txt   	- Count lines , words and charaters.
+	
+	cat file.txt    - Display file content.
+
+	grep"hello" file.txt - 
 10.Network Commands:
 
 	ping google.com  - CHecks netwoks connectivity.
@@ -97,16 +102,15 @@
 
 11. Packages Cmds:
 
-	sudo apt update - refresh package lists.
+	sudo apt update			 - refresh package lists.
 
-	sudo apt upgrade - upgrade installed packages.
+	sudo apt upgrade 	 	 - upgrade installed packages.
 
-	sudo apt install package name - install software.
+	sudo apt install package name 	 - install software.
 
-	sudo apt remove package name - remove  software.
+	sudo apt remove package name	 - remove  software.
 
-	sudo passwd username - change another user's password.
+	sudo passwd username		 - change another user's password.
 
-	apt search packages_name - search for packages.
-
------------------------------------------------------------------------------------------------------------
+	apt search packages_name 	 - search for packages.
+-------------------------------------------------------------------------------------------------------------
