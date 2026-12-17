@@ -95,7 +95,7 @@
 	
 	wget https:// example.com - Download a file. 
 
-11. Packeages Cmds:
+11. Packages Cmds:
 
 	sudo apt update - refresh package lists.
 
